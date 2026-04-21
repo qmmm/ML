@@ -1,0 +1,3 @@
+train_accuracy=0.875836
+test_accuracy=0.839695
+model_path=D:\py only\linear_regression_homework\ML_Project\models\svm_titanic_20260419.pkl
